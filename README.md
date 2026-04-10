@@ -15,6 +15,7 @@ This repo is intended to preserve the engine-specific and game-design specialist
 - Full-fidelity skill port
 - 20 specialist skill folders
 - Coverage across Unity, Unreal, Godot, Roblox, Blender, level design, narrative, audio, technical art, and systems design
+- Includes a Claude plugin subagent router in `agents/agency-game-development-router.md`
 
 ## Install for Claude Code
 
@@ -42,11 +43,18 @@ Example:
 /agency-game-development:game-designer
 ```
 
+Plugin subagent:
+
+```text
+@agency-game-development:agency-game-development-router
+```
+
 ## Notes
 
 - This repo keeps the original skill content and supporting files as closely as possible.
 - Codex-specific metadata was not carried forward into the active Claude manifest unless it mapped cleanly to Claude's public plugin structure.
 - Extra source files such as per-skill `agents/openai.yaml` are retained for provenance/reference, but the core Claude behavior is driven by the `skills/` tree.
+- A Claude-native router agent was added in the plugin root `agents/` directory so the plugin can expose an explicit specialist router through Claude's subagent system.
 
 ## Source
 
