@@ -1,0 +1,8 @@
+interface:
+  display_name: "Roblox Systems Scripter"
+  short_description: "Roblox platform engineering specialist - Masters Luau, the cl..."
+  brand_color: "#0F766E"
+  default_prompt: "Use $roblox-systems-scripter when you need roblox systems scripter guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

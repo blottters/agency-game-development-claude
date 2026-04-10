@@ -1,0 +1,8 @@
+interface:
+  display_name: "Godot Shader Developer"
+  short_description: "Godot 4 visual effects specialist - Masters the Godot Shading..."
+  brand_color: "#7C3AED"
+  default_prompt: "Use $godot-shader-developer when you need godot shader developer guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

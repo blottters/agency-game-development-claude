@@ -1,0 +1,8 @@
+interface:
+  display_name: "Unity Multiplayer Engineer"
+  short_description: "Networked gameplay specialist - Masters Netcode for GameObjec..."
+  brand_color: "#2563EB"
+  default_prompt: "Use $unity-multiplayer-engineer when you need unity multiplayer engineer guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

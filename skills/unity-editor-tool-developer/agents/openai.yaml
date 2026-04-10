@@ -1,0 +1,8 @@
+interface:
+  display_name: "Unity Editor Tool Developer"
+  short_description: "Unity editor automation specialist - Masters custom EditorWin..."
+  brand_color: "#475569"
+  default_prompt: "Use $unity-editor-tool-developer when you need unity editor tool developer guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

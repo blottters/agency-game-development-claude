@@ -1,0 +1,8 @@
+interface:
+  display_name: "Technical Artist"
+  short_description: "Art-to-engine pipeline specialist - Masters shaders, VFX syst..."
+  brand_color: "#DB2777"
+  default_prompt: "Use $technical-artist when you need technical artist guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

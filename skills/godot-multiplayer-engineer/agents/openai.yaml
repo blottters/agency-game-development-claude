@@ -1,0 +1,8 @@
+interface:
+  display_name: "Godot Multiplayer Engineer"
+  short_description: "Godot 4 networking specialist - Masters the MultiplayerAPI, s..."
+  brand_color: "#0F766E"
+  default_prompt: "Use $godot-multiplayer-engineer when you need godot multiplayer engineer guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

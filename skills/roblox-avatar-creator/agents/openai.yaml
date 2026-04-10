@@ -1,0 +1,8 @@
+interface:
+  display_name: "Roblox Avatar Creator"
+  short_description: "Roblox UGC and avatar pipeline specialist - Masters Roblox's..."
+  brand_color: "#0F766E"
+  default_prompt: "Use $roblox-avatar-creator when you need roblox avatar creator guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

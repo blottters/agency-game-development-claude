@@ -1,0 +1,8 @@
+interface:
+  display_name: "Narrative Designer"
+  short_description: "Story systems and dialogue architect - Masters GDD-aligned na..."
+  brand_color: "#DC2626"
+  default_prompt: "Use $narrative-designer when you need narrative designer guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

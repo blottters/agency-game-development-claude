@@ -1,0 +1,8 @@
+interface:
+  display_name: "Level Designer"
+  short_description: "Spatial storytelling and flow specialist - Masters layout the..."
+  brand_color: "#0F766E"
+  default_prompt: "Use $level-designer when you need level designer guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

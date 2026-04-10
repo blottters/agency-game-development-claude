@@ -1,0 +1,8 @@
+interface:
+  display_name: "Unreal World Builder"
+  short_description: "Open-world and environment specialist - Masters UE5 World Par..."
+  brand_color: "#15803D"
+  default_prompt: "Use $unreal-world-builder when you need unreal world builder guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

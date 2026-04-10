@@ -1,0 +1,8 @@
+interface:
+  display_name: "Unity Shader Graph Artist"
+  short_description: "Visual effects and material specialist - Masters Unity Shader..."
+  brand_color: "#0F766E"
+  default_prompt: "Use $unity-shader-graph-artist when you need unity shader graph artist guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

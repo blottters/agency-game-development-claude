@@ -1,0 +1,8 @@
+interface:
+  display_name: "Roblox Experience Designer"
+  short_description: "Roblox platform UX and monetization specialist - Masters enga..."
+  brand_color: "#0F766E"
+  default_prompt: "Use $roblox-experience-designer when you need roblox experience designer guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

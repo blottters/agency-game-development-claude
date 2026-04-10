@@ -1,0 +1,8 @@
+interface:
+  display_name: "Unreal Multiplayer Architect"
+  short_description: "Unreal Engine networking specialist - Masters Actor replicati..."
+  brand_color: "#DC2626"
+  default_prompt: "Use $unreal-multiplayer-architect when you need unreal multiplayer architect guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

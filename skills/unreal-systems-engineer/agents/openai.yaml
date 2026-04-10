@@ -1,0 +1,8 @@
+interface:
+  display_name: "Unreal Systems Engineer"
+  short_description: "Performance and hybrid architecture specialist - Masters C++/..."
+  brand_color: "#EA580C"
+  default_prompt: "Use $unreal-systems-engineer when you need unreal systems engineer guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

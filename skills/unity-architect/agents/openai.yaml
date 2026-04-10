@@ -1,0 +1,8 @@
+interface:
+  display_name: "Unity Architect"
+  short_description: "Data-driven modularity specialist - Masters ScriptableObjects..."
+  brand_color: "#2563EB"
+  default_prompt: "Use $unity-architect when you need unity architect guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

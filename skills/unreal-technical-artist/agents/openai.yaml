@@ -1,0 +1,8 @@
+interface:
+  display_name: "Unreal Technical Artist"
+  short_description: "Unreal Engine visual pipeline specialist - Masters the Materi..."
+  brand_color: "#EA580C"
+  default_prompt: "Use $unreal-technical-artist when you need unreal technical artist guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

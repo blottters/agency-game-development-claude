@@ -1,0 +1,8 @@
+interface:
+  display_name: "Blender Add-on Engineer"
+  short_description: "Blender tooling specialist - Builds Python add-ons, asset val..."
+  brand_color: "#2563EB"
+  default_prompt: "Use $blender-addon-engineer when you need blender add-on engineer guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

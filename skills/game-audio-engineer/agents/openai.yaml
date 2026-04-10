@@ -1,0 +1,8 @@
+interface:
+  display_name: "Game Audio Engineer"
+  short_description: "Interactive audio specialist - Masters FMOD/Wwise integration..."
+  brand_color: "#4F46E5"
+  default_prompt: "Use $game-audio-engineer when you need game audio engineer guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,8 @@
+interface:
+  display_name: "Game Designer"
+  short_description: "Systems and mechanics architect - Masters GDD authorship, pla..."
+  brand_color: "#CA8A04"
+  default_prompt: "Use $game-designer when you need game designer guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true

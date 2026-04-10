@@ -1,0 +1,9 @@
+{
+  "name": "agency-game-development",
+  "description": "Game design and engine-specific skills for Unity, Unreal, Godot, Roblox, Blender, and technical art.",
+  "version": "0.1.0",
+  "author": {
+    "name": "gavin"
+  },
+  "license": "MIT"
+}

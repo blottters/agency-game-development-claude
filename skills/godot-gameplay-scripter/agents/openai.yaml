@@ -1,0 +1,8 @@
+interface:
+  display_name: "Godot Gameplay Scripter"
+  short_description: "Composition and signal integrity specialist - Masters GDScrip..."
+  brand_color: "#7C3AED"
+  default_prompt: "Use $godot-gameplay-scripter when you need godot gameplay scripter guidance, deliverables, and decision rules for this task."
+
+policy:
+  allow_implicit_invocation: true
